@@ -1,5 +1,5 @@
 # 🎯 Germany Data Engineering Job Digest
-**Generated:** 2026-12-09 22:13 | **Top Matches Found:** 0
+**Generated:** 2026-12-10 23:54 | **Top Matches Found:** 0
 
 ---
 
